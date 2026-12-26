@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+src/research_agent.egg-info/PKG-INFO
+src/research_agent.egg-info/SOURCES.txt
+src/research_agent.egg-info/dependency_links.txt
+src/research_agent.egg-info/requires.txt
+src/research_agent.egg-info/top_level.txt
+src/research_agent/core/agent.py
+src/research_agent/core/config.py
+src/research_agent/core/state.py
+src/research_agent/llm/client.py
